@@ -5,7 +5,7 @@
 <p align="center">
 <a href="https://github.com/TheBouy3224/Aura-Launcher/releases/latest/download/Aura-Launcher-1.0.apk"><img src="img/btn-main.svg" alt="ดาวน์โหลด Aura Launcher 1.0" width="300"></a>
 &nbsp;
-<a href="https://github.com/TheBouy3224/Aura-Launcher/releases/latest/download/Aura-Launcher-1.0-backup.apk"><img src="img/btn-backup.svg" alt="ดาวน์โหลดตัวสำรอง" width="250"></a>
+<a href="https://github.com/TheBouy3224/Aura-Launcher/releases/latest/download/Aura-Launcher-1.0.backup.apk"><img src="img/btn-backup.svg" alt="ดาวน์โหลดตัวสำรอง" width="250"></a>
 </p>
 
 <p align="center">Android 8.0 ขึ้นไป · เครื่อง arm64 (มือถือส่วนใหญ่)</p>
