@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aura app icon "A - flame": red-to-amber flame with a soft red glow (aura-mockup/2-แบบร่าง/app-icon-flame.html, แบบ A). Old eclipse icon kept in aura_icon_foreground_eclipse.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M54,58m-34,0a34,34 0,1 1,68 0a34,34 0,1 1,-68 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="54" android:centerY="58" android:gradientRadius="34">
+                <item android:offset="0" android:color="#66FF2D4A"/>
+                <item android:offset="0.55" android:color="#26FF2D4A"/>
+                <item android:offset="1" android:color="#00FF2D4A"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+    <group android:translateX="24" android:translateY="22" android:scaleX="2.5" android:scaleY="2.6667">
+        <path android:pathData="M12,22c4,0 7,-3 7,-7 0,-4 -3,-6 -4,-10 -2,2 -3,4 -3,6 -1,-1 -2,-2 -2,-4 -3,3 -5,5 -5,8 0,4 3,7 7,7z">
+            <aapt:attr name="android:fillColor">
+                <gradient android:type="linear" android:startX="12" android:startY="22" android:endX="12" android:endY="3">
+                    <item android:offset="0" android:color="#FFFF2D4A"/>
+                    <item android:offset="0.6" android:color="#FFFF5A3C"/>
+                    <item android:offset="1" android:color="#FFFFB15A"/>
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

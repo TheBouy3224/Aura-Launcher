@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pojav button system strings (from PojavLauncher, LGPL-3.0) -->
+<resources>
+    <string name="control_chat">Chat</string>
+    <string name="control_debug">Debug</string>
+    <string name="control_down">▼</string>
+    <string name="control_inventory">Inv</string>
+    <string name="control_jump">⬛</string>
+    <string name="control_left">◀</string>
+    <string name="control_listplayers">Tab</string>
+    <string name="control_right">▶</string>
+    <string name="control_shift">◇</string>
+    <string name="control_thirdperson">3rd</string>
+    <string name="control_up">▲</string>
+    <string name="customctrl_addsubbutton">Add sub-button</string>
+    <string name="customctrl_editor_exit_msg">Are you sure you want to exit?</string>
+    <string name="customctrl_editor_exit_title">Leaving?</string>
+    <string name="customctrl_selectdefault">Select default controlmap</string>
+    <string name="global_clone">Clone</string>
+    <string name="global_delete">Delete</string>
+    <string name="global_error_field_empty">This field can\'t be empty</string>
+    <string name="global_load">Load</string>
+    <string name="global_no">No</string>
+    <string name="global_save">Save</string>
+    <string name="global_save_and_exit">Save and exit</string>
+    <string name="global_yes">Yes</string>
+    <string name="percent_format">%d%%</string>
+    <string name="color_default_hex" translatable="false">FFFF0000</string>
+    <string name="customctrl_absolute_tracking">Absolute finger tracking</string>
+    <string name="customctrl_background_color">Background color</string>
+    <string name="customctrl_button_opacity">Button Opacity</string>
+    <string name="customctrl_corner_radius">Corner radius</string>
+    <string name="customctrl_forward_lock">Forward lock</string>
+    <string name="customctrl_mapping">Mapping</string>
+    <string name="customctrl_orientation">Orientation</string>
+    <string name="customctrl_passthru">Mouse pass-thru</string>
+    <string name="customctrl_size">Size</string>
+    <string name="customctrl_stroke_color">Stroke color</string>
+    <string name="customctrl_stroke_width">Stroke width</string>
+    <string name="customctrl_swipeable">Swipeable</string>
+    <string name="customctrl_toggle">Toggleable</string>
+    <string name="customctrl_visibility_in_menus">In menus</string>
+    <string name="customctrl_visibility_ingame">In-game</string>
+    <string name="customctrl_visibility_title">Visibility</string>
+    <string name="global_name">Name</string>
+    <string name="hint_control_mapping">"Touch the top center cogwheel to open the context menu ⚙\nTap a button to customize: edit, resize, remove, or change its keybinds."</string>
+    <string name="customctrl_addbutton">Add button</string>
+    <string name="customctrl_addbutton_drawer">Add button drawer</string>
+    <string name="customctrl_addbutton_joystick">Add joystick</string>
+    <string name="customctrl_export">Export controlmap</string>
+    <string-array name="menu_customcontrol_customactivity">
+        <item>@string/customctrl_addbutton</item>
+        <item>@string/customctrl_addbutton_drawer</item>
+        <item>@string/customctrl_addbutton_joystick</item>
+        <item>@string/global_load</item>
+        <item>@string/global_save</item>
+        <item>@string/customctrl_selectdefault</item>
+        <item>@string/customctrl_export</item>
+    </string-array>
+    <string name="pojav_ctrl_use_system">Use %1$s buttons</string>
+    <string name="pojav_ctrl_in_use">Used in game</string>
+    <string name="fcl_ctrl_desc">FoldCraftLauncher button system: button groups, direction pads, button styles, press/long-press/double-tap events. Opens and saves FCL button files.</string>
+    <string name="fcl_ctrl_import_skipped">These files are not FCL button files, or are broken, so they were not added:</string>
+    <string name="fcl_ctrl_author">By %1$s</string>
+    <string name="fcl_ctrl_groups">%1$d groups</string>
+    <string name="pojav_ctrl_import">Import</string>
+    <string name="pojav_ctrl_export">Export</string>
+    <string name="pojav_ctrl_exported">Button set file saved</string>
+    <string name="pojav_ctrl_use_this">Use this set</string>
+    <string name="pojav_ctrl_default_set">Main set</string>
+    <string name="pojav_ctrl_category_label">System</string>
+    <string name="pojav_ctrl_desc">PojavLauncher button system: drawers (grouped buttons), joystick, swipe and toggle keys. Opens and saves Pojav button files.</string>
+    <string name="pojav_ctrl_imported">Added %1$d sets (skipped %2$d)</string>
+    <string name="pojav_ctrl_import_skipped">These files are not Pojav button sets or are damaged, so they were not added:</string>
+</resources>

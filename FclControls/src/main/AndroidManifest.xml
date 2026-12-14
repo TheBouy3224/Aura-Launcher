@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- FCL's button editor outside the game (FCL's ControllerActivity) -->
+        <activity
+            android:name="com.tungsten.fcl.activity.ControllerActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize|smallestScreenSize|screenLayout|keyboard|navigation"
+            android:screenOrientation="sensorLandscape"
+            android:theme="@style/Theme.AuraFcl" />
+    </application>
+
+</manifest>

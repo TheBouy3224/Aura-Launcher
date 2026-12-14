@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aura: FCL's app theme (Theme.FoldCraftLauncher) in Aura's red on black. -->
+    <style name="Theme.AuraFcl" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">#E0243F</item>
+        <item name="colorPrimaryVariant">#E0243F</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#E0243F</item>
+        <item name="colorSecondaryVariant">#E0243F</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorAccent">#E0243F</item>
+        <item name="colorControlActivated">#E0243F</item>
+        <item name="android:colorBackground">#0B0B0E</item>
+        <item name="android:windowBackground">#0B0B0E</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#B3FFFFFF</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

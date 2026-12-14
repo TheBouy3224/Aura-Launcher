@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aura: game window opens on plain black (continues the black screen after the punch, no white splash) -->
+<resources>
+    <style name="AppTheme.AuraGame" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowDisablePreview">false</item>
+    </style>
+</resources>

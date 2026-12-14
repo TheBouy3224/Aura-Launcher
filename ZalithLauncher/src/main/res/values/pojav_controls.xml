@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pojav button system: colors/sizes/theme, recolored to Aura black/red -->
+<resources>
+    <color name="background_app">#141418</color>
+    <color name="background_status_bar">#1B1B20</color>
+
+    <dimen name="padding_small">@dimen/_2sdp</dimen>
+    <dimen name="padding_moderate">@dimen/_6sdp</dimen>
+    <dimen name="padding_heavy">@dimen/_12sdp</dimen>
+
+    <style name="ThickDivider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/_1sdp</item>
+        <item name="android:background">?android:attr/listDivider</item>
+    </style>
+
+    <style name="Theme.AuraPojavControls" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#E0243F</item>
+        <item name="colorPrimaryDark">#0B0B0E</item>
+        <item name="colorAccent">#E0243F</item>
+        <item name="colorControlActivated">#E0243F</item>
+        <item name="colorBackgroundFloating">#1B1B20</item>
+        <item name="android:colorBackground">#0B0B0E</item>
+        <item name="android:windowBackground">#0B0B0E</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#B4B4BC</item>
+        <item name="alertDialogTheme">@style/Theme.AuraPojavControls.Dialog</item>
+    </style>
+
+    <!-- Pojav's dialogs (save/exit/load): Aura colors, also when shown over the game -->
+    <style name="Theme.AuraPojavControls.Dialog" parent="ThemeOverlay.AppCompat.Dialog.Alert">
+        <item name="colorPrimary">#E0243F</item>
+        <item name="colorAccent">#E0243F</item>
+        <item name="colorControlActivated">#E0243F</item>
+        <item name="android:colorBackground">#1B1B20</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:textColorSecondary">#B4B4BC</item>
+        <item name="buttonBarPositiveButtonStyle">@style/AuraPojavDialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/AuraPojavDialogButton</item>
+        <item name="buttonBarNeutralButtonStyle">@style/AuraPojavDialogButton</item>
+    </style>
+
+    <style name="AuraPojavDialogButton" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">#E0243F</item>
+    </style>
+</resources>
