@@ -170,6 +170,13 @@ fun LauncherScreen(
                 }
             }
 
+            // required by Zalith's GPL additional terms: keep this exact English wording on the main screen
+            Text(
+                text = "Unofficial Modified Version",
+                modifier = Modifier.align(Alignment.BottomEnd).padding(end = 14.dp, bottom = 8.dp),
+                color = AuraMuted,
+                fontSize = 11.sp,
+            )
         }
     }
 }
